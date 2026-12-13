@@ -10,15 +10,12 @@ Building web applications, scalable APIs, and practical software solutions.
 
 ## 🚀 About Me
 
-- 💻 Full Stack Developer with **4 years of experience**.
-- ⚛️ Experienced in React.js, Next.js, TypeScript, and JavaScript.
-- ⚙️ Backend development with Node.js, Express.js, and MongoDB.
-- 🔐 Interested in authentication, authorization, API design, and database optimization.
-- ⚡ Working with Redis, caching, and application performance optimization.
-- 🧠 Exploring AI-assisted development, MCP, and Spec-Driven Development.
-- 🚀 Currently building **FlowMind AI**, a project management application.
+| | |
+|:---|:---:|
+| - 💻 Full Stack Developer with **4 years of experience**.<br><br>- ⚛️ Experienced in React.js, Next.js, TypeScript, and JavaScript.<br><br>- ⚙️ Backend development with Node.js, Express.js, and MongoDB.<br><br>- 🔐 Interested in authentication, API design, and database optimization.<br><br>- ⚡ Working with Redis, caching, and application performance.<br><br>- 🚀 Currently building **FlowMind AI**. | ![Coding Animation](https://camo.githubusercontent.com/e5cf98e2c5d81651d4127921302402768c5e851afd16e56bf4a1223ca6951b1c/68747470733a2f2f6d65646961322e67697068792e636f6d2f6d656469612f7167515567674143335066763638377150432f67697068792e676966) |
 
 ---
+
 
 ## ⚡ What I Work On
 

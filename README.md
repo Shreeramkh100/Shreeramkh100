@@ -2,104 +2,72 @@
 
 ### Full Stack Developer | React.js | Next.js | Node.js | TypeScript
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/Shreeramkh100.png](https://github.com/Shreeramkh100.png)" width="120" alt="Shreeram Haridas" />
-\</p>
+![Profile](https://github.com/Shreeramkh100.png)
 
-\<p align="center">
-&#x20; Building modern web applications, scalable APIs, and meaningful digital experiences.
-\</p>
+Building web applications, scalable APIs, and practical software solutions.
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Full Stack Developer with **4 years of experience** building web applications.
-- ⚛️ Passionate about React.js, Next.js, TypeScript, and modern frontend architecture.
-- ⚙️ Experienced in backend development with Node.js, Express.js, and MongoDB.
-- 🔐 Interested in authentication, authorization, API design, database optimization, and caching.
-- 🧠 Exploring AI-assisted development, Model Context Protocol (MCP), and Spec-Driven Development.
-- 🚀 Currently building **FlowMind AI**, an intelligent project management application.
-- 🎯 Always learning, experimenting, and improving how I build software.
+- 💻 Full Stack Developer with **4 years of experience**.
+- ⚛️ Experienced in React.js, Next.js, TypeScript, and JavaScript.
+- ⚙️ Backend development with Node.js, Express.js, and MongoDB.
+- 🔐 Interested in authentication, authorization, API design, and database optimization.
+- ⚡ Working with Redis, caching, and application performance optimization.
+- 🧠 Exploring AI-assisted development, MCP, and Spec-Driven Development.
+- 🚀 Currently building **FlowMind AI**, a project management application.
 
 ---
 
 ## ⚡ What I Work On
 
-- 🌐 Full Stack Web Application Development
-- ⚛️ Modern Frontend Architecture
-- 🔧 Backend Engineering & REST APIs
-- 🔐 Authentication & Role-Based Access Control
-- 🗄️ Database Design & Optimization
-- ⚡ Redis Caching & Application Performance
-- 🧪 Testing & Code Quality
-- 🤖 AI-Assisted Development Workflows
+- Full Stack Web Application Development
+- Frontend Architecture
+- Backend Engineering & REST APIs
+- Authentication & Role-Based Access Control
+- Database Design & Optimization
+- Redis & Caching
+- Application Performance
+- Testing & Code Quality
 
 ---
 
 ## 💡 Key Engineering Highlights
 
-- ⚙️ Built an end-to-end B2B quote-to-order workflow
-  → Improved quote creation speed by approximately **40%**.
-
-- ⚡ Optimized application performance
-  → Achieved approximately **25% improvement** through Redis caching and frontend optimizations.
-
-- 🧩 Developed reusable React.js and TypeScript components
-  → Reduced feature development time by approximately **30%**.
-
-- 🔄 Modernized a legacy clinical data recording workflow
-  → Increased user adoption by approximately **35%**.
-
-- 🧪 Improved application reliability through automated testing
-  → Reduced regression defects by approximately **40%**.
+- ⚙️ Developed a B2B quote-to-order workflow, improving quote creation speed by approximately **40%**.
+- ⚡ Improved application performance by approximately **25%** through caching and frontend optimizations.
+- 🧩 Built reusable React.js and TypeScript components, reducing feature development time by approximately **30%**.
+- 🔄 Modernized a legacy clinical data recording workflow, increasing user adoption by approximately **35%**.
+- 🧪 Improved automated testing coverage and reduced regression defects by approximately **40%**.
 
 ---
 
 ## 🧠 Tech Stack
 
-### Frontend Development
+### Frontend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css,tailwind)
 
-- React.js, Next.js, TypeScript, JavaScript
-- Redux Toolkit, React Query
-- Tailwind CSS, SCSS, Fluent UI
+React.js · Next.js · TypeScript · JavaScript · Redux Toolkit · React Query · Tailwind CSS · SCSS · Fluent UI
 
-### Backend Development
+### Backend
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
-\</p>
+![Backend](https://skillicons.dev/icons?i=nodejs,express)
 
-- Node.js, Express.js
-- REST API Development
-- JWT Authentication & RBAC
-- Middleware & API Architecture
+Node.js · Express.js · REST APIs · JWT Authentication · RBAC
 
 ### Databases & Caching
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,redis](https://skillicons.dev/icons?i=mongodb,redis)" />
-\</p>
+![Databases](https://skillicons.dev/icons?i=mongodb,redis)
 
-- MongoDB, Mongoose
-- Aggregation Pipelines
-- Redis & Caching Strategies
+MongoDB · Mongoose · Aggregation Pipelines · Redis
 
-### Testing, DevOps & Tools
+### Testing & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,azure,postman,jest,vscode](https://skillicons.dev/icons?i=docker,git,github,azure,postman,jest,vscode)" />
-\</p>
+![Tools](https://skillicons.dev/icons?i=docker,git,github,azure,postman,jest,vscode)
 
-- Jest, React Testing Library
-- Docker, Azure CI/CD
-- Git, GitHub, Postman
-- GitHub Copilot & MCP
-- Figma MCP, Playwright MCP
+Jest · React Testing Library · Docker · Azure CI/CD · Git · GitHub · Postman · GitHub Copilot · MCP
 
 ---
 
@@ -107,50 +75,44 @@
 
 ### 🚀 FlowMind AI
 
-An intelligent project management application focused on simplifying project organization, collaboration, and task management.
+A project management application focused on project organization, collaboration, and task management.
 
 **Technology Stack:**
 
-Next.js | TypeScript | Node.js | Express.js | MongoDB | Redis
+Next.js · TypeScript · Node.js · Express.js · MongoDB · Redis
 
-[🔗 Explore FlowMind AI](https://github.com/Shreeramkh100/FlowMind-AI)
+[Explore FlowMind AI](https://github.com/Shreeramkh100/FlowMind-AI)
 
 ---
 
 ## 🏆 Achievements
 
-- 🛰️ **ISRO Research Project:** Designed and developed a 6-DOF robotic arm with a gripper for capturing non-cooperative spacecraft.
-- 🎓 **Academic Achievement:** Graduated with a B.E. in Mechanical Engineering with a CGPA of 8.9/10.
-- 💻 **Full Stack Development:** Hands-on training in modern full-stack development.
+- 🛰️ **ISRO Research Project:** Worked on a 6-DOF robotic arm with a gripper for capturing non-cooperative spacecraft.
+- 🎓 **Education:** B.E. in Mechanical Engineering, CMR Institute of Technology, with a CGPA of **8.9/10**.
 
 ---
 
 ## 👨‍💻 Leadership
 
-- Represented the department as a **Placement Coordinator** at CMR Institute of Technology.
-- Coordinated campus placement activities and communication between students and placement teams.
+- Served as a **Placement Coordinator** at CMR Institute of Technology.
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/Shreeramkh100](https://github.com/Shreeramkh100)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://shreeram-haridas-portfolio.netlify.app](https://shreeram-haridas-portfolio.netlify.app)">     \<img src="[https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shreeramkh100)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shreeram-haridas-portfolio.netlify.app)
 
 ---
 
 ## 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=Shreeramkh100&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Shreeramkh100\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shreeramkh100&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreeramkh100\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Shreeramkh100&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Shreeramkh100&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Shreeramkh100\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shreeramkh100&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Shreeramkh100&theme=tokyonight&hide_border=true)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Build with purpose. Learn continuously. Improve with every iteration."\</i>
-\</p>
+*"Build with purpose. Learn continuously. Improve with every iteration."*
